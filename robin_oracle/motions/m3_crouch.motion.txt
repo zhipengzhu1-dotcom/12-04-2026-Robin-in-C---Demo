@@ -1,0 +1,31 @@
+# crouch with the feet held by IK (thighs rise under the skirt), hold, stand up again
+# format: see MOTION_FORMAT.md
+length	180
+sample	30
+sample	40
+sample	50
+sample	60
+sample	80
+sample	110
+sample	120
+sample	130
+sample	150
+sample	180
+frame	0
+bone	センター	0	0	0	0	0	0	1
+bone	上半身	0	0	0	0	0	0	1
+frame	30
+bone	センター	0	0	0	0	0	0	1
+bone	上半身	0	0	0	0	0	0	1
+frame	50
+bone	センター	0	-3	-0.4	0	0	0	1
+bone	上半身	0	0	0	0.130526192	0	0	0.991444861
+frame	110
+bone	センター	0	-3	-0.4	0	0	0	1
+bone	上半身	0	0	0	0.130526192	0	0	0.991444861
+frame	130
+bone	センター	0	0	0	0	0	0	1
+bone	上半身	0	0	0	0	0	0	1
+frame	180
+bone	センター	0	0	0	0	0	0	1
+bone	上半身	0	0	0	0	0	0	1

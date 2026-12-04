@@ -1,0 +1,6 @@
+# late in a long session, at conversation distance: her energy is nearly spent, so she tires (slower blinks, a hidden yawn) without slumping
+# format: see VIEWER_FORMAT.md
+length	150
+rapport	0.6
+mood	0.6	0.08	0.8
+camera	0.000	0.0000	15.0000	-22.0000	0.0000	14.5000	0.0000

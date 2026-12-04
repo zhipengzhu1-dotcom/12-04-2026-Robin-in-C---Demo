@@ -1,0 +1,7 @@
+# IK on: centre lowered and shifted, both foot IK targets moved
+# format: see POSE_FORMAT.md
+bone	センター	0.6	-2.4	-0.5	0	0	0	1
+bone	上半身	0	0	0	0.104528463	0	0	0.994521895
+bone	左足ＩＫ	0.4	1.2	-2.2	-0.172987394	0.0858316512	-0.0151344359	0.981060262
+bone	右足ＩＫ	-0.8	0	1	0	-0.130526192	0	0.991444861
+bone	右つま先ＩＫ	0	0.4	0	0	0	0	1

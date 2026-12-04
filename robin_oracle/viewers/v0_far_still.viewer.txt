@@ -1,0 +1,4 @@
+# a stranger watches from the front, far away, without moving: greeting, idle life, turning inward
+# format: see VIEWER_FORMAT.md
+length	180
+camera	0.000	0.0000	10.3930	-44.8670	0.0000	10.4000	0.0000

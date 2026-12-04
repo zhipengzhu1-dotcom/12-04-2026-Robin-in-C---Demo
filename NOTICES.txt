@@ -1,0 +1,86 @@
+﻿NOTICES / 声明
+==============
+
+
+1. The model: Robin (知更鸟)
+
+Robin is a character from Honkai: Star Rail. The character and the original
+model are © miHoYo. The MMD model was edited by 杏子酱Kyouko. It is compiled
+into Robin.exe and shared with the model editor's permission.
+
+The model's terms (its RM.txt, quoted below) still apply to you. In short:
+don't take the model out of Robin.exe and pass it on; don't use it
+commercially; don't use it for R-18, extreme religious, gory or grotesque
+work, or to attack anyone; and don't use it to train AI or in an AI dataset.
+
+知更鸟是《崩坏：星穹铁道》中的角色，角色与原模型版权归 miHoYo（米哈游）所有。
+MMD 模型由 杏子酱Kyouko 改造，编译在 Robin.exe 中，经模型改造者许可在此分享。
+模型的使用规约（即下面引用的 RM.txt）对你同样有效。
+
+  RM.txt, as the model editor wrote it / 模型改造者原文：
+
+    允许改造，优化骨骼和刚体，重制UV
+    ===================
+    请勿二次配布
+    请勿用于18禁作品，极端宗教宣传，血腥恐怖猎奇作品，人身攻击等
+    请勿用于商业用途
+    请勿将模型以任何形式用于AI模型训练或生成式AI数据集。
+    请勿违反以上行为，否则将被联系删除作品，版权方保留对情节严重者依法追究法律责任的权利。
+    他人使用本模型所造成的一切不良后果，不由模型改造者与miHoYo承担，请向使用者追究全部责任
+    模型编辑：杏子酱Kyouko
+    模型版权所属miHoYo
+
+  In English (a translation):
+
+    Modifying the model, optimising its bones and rigid bodies, and redoing
+    its UVs are allowed.
+    Do not redistribute the model.
+    Do not use it for R-18 works, extreme religious propaganda, gory, horror
+    or grotesque works, personal attacks and the like.
+    Do not use it commercially.
+    Do not use the model in any form to train AI models or in generative-AI
+    datasets.
+    Whoever breaks these terms will be asked to take their work down, and the
+    rights holder reserves the right to take legal action in serious cases.
+    Any harm caused by others' use of this model is not the responsibility of
+    the model editor or miHoYo; it lies entirely with the user.
+    Model editor: 杏子酱Kyouko
+    Model copyright: miHoYo
+
+
+2. The physics
+
+Parts of the physics (core\rv_phys.c and core\rv_phys_collide.c in the source)
+are closely ported from Bullet Physics 2.75. They were written anew in C; no
+Bullet code is linked or copied. These are altered versions and not the
+original software.
+
+  Bullet Continuous Collision Detection and Physics Library
+  Copyright (c) 2003-2009 Erwin Coumans  http://bulletphysics.org
+
+  The box-box test (btBoxBoxDetector) is from the Open Dynamics Engine,
+  Copyright (C) 2001,2002 Russell L. Smith, re-distributed by Bullet under the
+  zlib licence with his permission.
+
+  This software is provided 'as-is', without any express or implied warranty.
+  In no event will the authors be held liable for any damages arising from the
+  use of this software. Permission is granted to anyone to use this software
+  for any purpose, including commercial applications, and to alter it and
+  redistribute it freely, subject to the following restrictions:
+  1. The origin of this software must not be misrepresented; you must not
+     claim that you wrote the original software. If you use this software in a
+     product, an acknowledgment in the product documentation would be
+     appreciated but is not required.
+  2. Altered source versions must be plainly marked as such, and must not be
+     misrepresented as being the original software.
+  3. This notice may not be removed or altered from any source distribution.
+
+
+3. The program
+
+The program's own C code: all rights reserved. You may download Robin, run
+it, read its source, and share this package unchanged and free of charge. You
+may not reuse the code in other work, and Robin is not to be sold.
+
+程序本身的 C 代码保留所有权利。你可以下载、运行 Robin，阅读它的源代码，也可以
+原样免费分享这个压缩包；但不能把代码用在其他作品里，也不能出售 Robin。

@@ -1,0 +1,4 @@
+# whole model moved and turned by the root; groove lifts the body off its IK targets
+# format: see POSE_FORMAT.md
+bone	全ての親	3	0	-2	0	0.258819045	0	0.965925826
+bone	グルーブ	0	1	0	0	-0.0871557427	0	0.996194698

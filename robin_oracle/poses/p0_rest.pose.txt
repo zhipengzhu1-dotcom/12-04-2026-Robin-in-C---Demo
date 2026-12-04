@@ -1,0 +1,2 @@
+# rest pose: nothing moved
+# format: see POSE_FORMAT.md

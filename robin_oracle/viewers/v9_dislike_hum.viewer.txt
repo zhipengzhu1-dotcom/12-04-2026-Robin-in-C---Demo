@@ -1,0 +1,5 @@
+# ten minutes in which the viewer dislikes every hum: afterwards she should hum less
+# format: see VIEWER_FORMAT.md
+length	600
+camera	0.000	0.0000	15.0000	-22.0000	0.0000	14.5000	0.0000
+dislike_when	hum

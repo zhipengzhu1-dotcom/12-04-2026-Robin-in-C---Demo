@@ -1,0 +1,33 @@
+# Build outputs
+robin_c/build/
+
+# C generated from the model by robin_c/build.bat (regenerated on every build)
+robin_c/generated/
+
+# The original download of the model (the model itself is in 知更鸟/)
+/知更鸟_by_绝区零/
+*.zip
+
+# Blender reference rigs and reference dumps made from the model (large, regenerable)
+robin_oracle/ref/
+robin_oracle/ref_nophysics/
+robin_oracle/ref_physics/
+robin_oracle/ref_physics_variants/
+robin_oracle/work/
+robin_oracle/work_physics/
+
+# Renders and screenshots
+*.mp4
+/screenshots/
+
+# Motion-capture data (licensed for personal research; not to be passed on)
+/motion_data/
+
+# Her profile for this viewer (rapport and what she has learned)
+robin_c/profile/
+
+# Tooling
+__pycache__/
+.scratch/
+.claude/worktrees/
+.claude/settings.local.json

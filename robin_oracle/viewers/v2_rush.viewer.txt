@@ -1,0 +1,9 @@
+# at conversation distance, then the camera rushes to her face in a quarter second and stays 3 s: startle and recovery
+# format: see VIEWER_FORMAT.md
+length	40
+camera	0.000	0.0000	15.0000	-22.0000	0.0000	14.5000	0.0000
+camera	12.000	0.0000	15.0000	-22.0000	0.0000	14.5000	0.0000
+camera	12.250	0.0000	17.6000	-3.2000	0.0000	17.6000	0.0000
+camera	15.250	0.0000	17.6000	-3.2000	0.0000	17.6000	0.0000
+camera	17.000	0.0000	15.0000	-22.0000	0.0000	14.5000	0.0000
+camera	40.000	0.0000	15.0000	-22.0000	0.0000	14.5000	0.0000

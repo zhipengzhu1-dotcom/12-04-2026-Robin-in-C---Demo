@@ -1,0 +1,9 @@
+# far, then to conversation distance, then close to her face: movement should shrink as the viewer nears
+# format: see VIEWER_FORMAT.md
+length	70
+camera	0.000	0.0000	10.3930	-44.8670	0.0000	10.4000	0.0000
+camera	10.000	0.0000	10.3930	-44.8670	0.0000	10.4000	0.0000
+camera	14.000	0.0000	15.0000	-22.0000	0.0000	14.5000	0.0000
+camera	30.000	0.0000	15.0000	-22.0000	0.0000	14.5000	0.0000
+camera	33.000	0.0000	17.5000	-7.5000	0.0000	17.6000	0.0000
+camera	70.000	0.0000	17.5000	-7.5000	0.0000	17.6000	0.0000

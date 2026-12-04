@@ -1,0 +1,11 @@
+# rest pose held for 5 seconds: everything simulated falls and settles under gravity
+# format: see MOTION_FORMAT.md
+length	150
+sample	3
+sample	6
+sample	15
+sample	30
+sample	60
+sample	90
+sample	150
+frame	0

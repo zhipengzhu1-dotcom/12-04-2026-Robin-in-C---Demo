@@ -1,0 +1,32 @@
+# head shaken left and right through 60 degrees, then still: hair response and decay
+# format: see MOTION_FORMAT.md
+length	120
+sample	30
+sample	34
+sample	38
+sample	42
+sample	46
+sample	50
+sample	54
+sample	58
+sample	62
+sample	70
+sample	80
+sample	100
+sample	120
+frame	0
+bone	頭	0	0	0	0	0	0	1
+frame	30
+bone	頭	0	0	0	0	0	0	1
+frame	34
+bone	頭	0	0	0	0	0.258819045	0	0.965925826
+frame	42
+bone	頭	0	0	0	-0	-0.258819045	-0	0.965925826
+frame	50
+bone	頭	0	0	0	0	0.258819045	0	0.965925826
+frame	58
+bone	頭	0	0	0	-0	-0.258819045	-0	0.965925826
+frame	62
+bone	頭	0	0	0	0	0	0	1
+frame	120
+bone	頭	0	0	0	0	0	0	1

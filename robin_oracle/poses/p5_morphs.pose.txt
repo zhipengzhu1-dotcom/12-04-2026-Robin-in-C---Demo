@@ -1,0 +1,7 @@
+# facial morphs only
+# format: see POSE_FORMAT.md
+morph	まばたき	1
+morph	あ	0.6
+morph	口角上げ	0.5
+morph	怒り	0.3
+morph	じと目	0.25

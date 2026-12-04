@@ -1,0 +1,5 @@
+# the same still viewer as v0, but as someone she is fully comfortable with: more playful, more singing to herself
+# format: see VIEWER_FORMAT.md
+length	180
+rapport	0.95
+camera	0.000	0.0000	10.3930	-44.8670	0.0000	10.4000	0.0000

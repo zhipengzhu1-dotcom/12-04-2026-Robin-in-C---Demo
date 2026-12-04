@@ -1,0 +1,11 @@
+# the same request seven times in a row: variations, amusement, then her own choice
+# format: see VIEWER_FORMAT.md
+length	45
+camera	0.000	0.0000	10.3930	-44.8670	0.0000	10.4000	0.0000
+request	6	wave
+request	10	wave
+request	14	wave
+request	18	wave
+request	22	wave
+request	26	wave
+request	30	wave
